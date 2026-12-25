@@ -4,15 +4,15 @@ Two hand tracking demos for RoboBaton NEO. Both use the same camera stream and 7
 
 ## Classic
 
-Open your palm to form a Christmas tree. Make a fist to turn it into a NEO board.
+Open your palm to form a Christmas tree. Make a fist to turn it into a RoboBaton NEO board.
 
 <p align="center">
-  <img src="docs/classic.jpg" width="560" alt="Classic mode showing a particle Christmas tree and a NEO board">
+  <img src="docs/classic.jpg" width="560" alt="Classic mode showing a particle Christmas tree and a RoboBaton NEO board">
 </p>
 
 ## AR
 
-Grow a tree above your palm, pinch to place NEO on your fingertip, or make a fist to gather the particles into a golden ball.
+Grow a tree above your palm, pinch to place RoboBaton NEO on your fingertip, or make a fist to gather the particles into a golden ball.
 
 <p align="center">
   <img src="docs/ar.jpg" width="760" alt="Open palm, pinch and fist with their corresponding AR effects">
