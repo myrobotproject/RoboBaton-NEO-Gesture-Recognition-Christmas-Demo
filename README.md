@@ -1,4 +1,4 @@
-# RoboBaton NEO Christmas
+# RoboBaton NEO Gesture Recognition Christmas Demo
 
 Two hand tracking demos for RoboBaton NEO. Both use the same camera stream and 7,021 particles.
 
